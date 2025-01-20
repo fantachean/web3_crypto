@@ -1,5 +1,5 @@
 ![](https://github.com/jerry-D/MarkdownBase64ImageConverter/blob/master/SYMPL_logo_med.png)
-# embiggen
+# Ruby
 (March 16, 2022) The Universal Floating-Point ISA has issued as US Patent No. US11275584B2.  It can be downloaded using the following link:
 
 https://github.com/jerry-D/HedgeHog-Fused-Spiking-Neural-Network-Emulator-Compute-Engine/blob/master/US-11275584-B2_I.pdf
